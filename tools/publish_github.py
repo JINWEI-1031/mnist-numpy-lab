@@ -1,5 +1,6 @@
 """Publish the prepared project from an interactive Windows terminal."""
 import argparse
+import base64
 import json
 import os
 from pathlib import Path
@@ -89,8 +90,14 @@ def main():
         command.write_text('@echo off\r\n"' + sys.executable + '" "' + str(helper) + '" %*\r\n', encoding="utf-8")
         push_env = dict(env, GIT_ASKPASS=str(command), GIT_TERMINAL_PROMPT="0",
                         MNIST_PUSH_LOGIN=login, MNIST_PUSH_TOKEN=credential)
+        # Supply authentication in this Git process only, avoiding an interactive helper.
+        config_index = int(push_env.get("GIT_CONFIG_COUNT", "0"))
+        push_env["GIT_CONFIG_COUNT"] = str(config_index + 1)
+        push_env[f"GIT_CONFIG_KEY_{config_index}"] = "http." + clone_url + ".extraHeader"
+        basic = base64.b64encode((login + ":" + credential).encode()).decode()
+        push_env[f"GIT_CONFIG_VALUE_{config_index}"] = "Authorization: Basic " + basic
         print("Uploading project to " + URL, flush=True)
-        git("-c", "credential.helper=", "push", "--set-upstream", "origin", "main", env=push_env, capture=False)
+        git("-c", "credential.helper=", "push", "--progress", "--set-upstream", "origin", "main", env=push_env, capture=False)
     credential = None
     actual_head = git("ls-remote", "origin", "refs/heads/main", env=env).stdout.split()[0]
     if actual_head != expected_head:
