@@ -1,0 +1,11 @@
+{
+  "val_acc": 0.9858333333333333,
+  "val_err": 170,
+  "n_val": 12000,
+  "best_val_loss": 0.06426093673706054,
+  "best_epoch": 49,
+  "epochs_run": 60,
+  "total_sec": 782.9880550000235,
+  "peak_mem_mb": 477.66796875,
+  "n_params": 569226
+}

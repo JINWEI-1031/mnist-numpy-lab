@@ -1,0 +1,19 @@
+algo,variant,key_hparams,val_acc,val_err,n_val,fit_sec,predict_val_sec,predict_10k_sec,peak_mem_mb,n_proto,note
+knn,A++-smoke,k=5;w=linear;pca64;augx5;deskew=True;center=True;dmode=vertical;pca_fit=aug,0.9540,0.0460,999,0.0,0.2,,-1,15000,
+knn,A++-smoke,k=5;w=linear;pca64;augx5;deskew=True;center=True;dmode=vertical;pca_fit=aug,0.9540,0.0460,999,0.0,0.2,,359,15000,
+knn,A++,k=5;w=linear;pca64;augx9;deskew=True;center=True;dmode=vertical;pca_fit=aug,0.0958,0.9042,12000,1.1,52.4,,1754,432000,L0落地 EXP-01-A-01
+knn,A++,k=5;w=linear;pca64;augx9;deskew=True;center=True;dmode=vertical;pca_fit=aug,0.9828,0.0172,12000,1.7,89.8,,1862,432000,L0落地 EXP-01-A-01 (修复写入指针后重跑)
+knn,A++-hdeskew,k=5;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9882,0.0118,12000,1.8,91.2,,1861,432000,L1 EXP-01-A-02 单变量: deskew_mode vertical->horizontal
+knn,A++-hdeskew,k=1;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9855,0.0145,12000,2.0,56.3,,1861,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew,k=3;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9855,0.0145,12000,2.0,64.7,,1968,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew,k=5;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9882,0.0118,12000,2.0,89.7,,1969,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew,k=7;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9887,0.0113,12000,2.0,100.8,,1969,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew,k=9;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9889,0.0111,12000,2.0,90.2,,1969,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew,k=15;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9885,0.0115,12000,2.0,90.1,,1969,432000,"L1 EXP-01-A-03 单变量: 扫k (基线=horizontal,k=5)"
+knn,A++-hdeskew-k9,k=9;w=linear;pca32;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9875,0.0125,12000,1.5,124.3,,1700,432000,L1 EXP-01-A-04 单变量: pca_dim 64->32
+knn,A++-hdeskew-k9,k=9;w=linear;pca100;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9883,0.0117,12000,1.7,109.9,,2043,432000,L1 EXP-01-A-04 单变量: pca_dim 64->100
+knn,A++-final,k=9;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9889,0.0111,12000,2.4,125.7,,1861,432000,EXP-01-A-05 当前最优配置定档并存盘: horizontal+k9+pca64+aug9
+knn,A+-noaug,k=9;w=linear;pca64;augx1;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9832,0.0168,12000,0.2,12.6,,1317,48000,L1 EXP-01-A-06 单变量: aug 9->1
+knn,A++-x5,k=9;w=linear;pca64;augx5;deskew=True;center=True;dmode=horizontal;pca_fit=aug,0.9881,0.0119,12000,1.0,52.7,,1837,240000,L1 EXP-01-A-06 单变量: aug 9->5
+knn,A++-noCenter,k=9;w=linear;pca64;augx9;deskew=True;center=False;dmode=horizontal;clip=0.5;pca_fit=aug,0.9880,0.0120,12000,2.3,143.7,,1862,432000,L1 EXP-01-A-07 单变量: center on->off
+knn,A++-clip1.0,k=9;w=linear;pca64;augx9;deskew=True;center=True;dmode=horizontal;clip=1.0;pca_fit=aug,0.9887,0.0113,12000,8.0,165.3,,1861,432000,L1 EXP-01-A-08 单变量: alpha_clip 0.5->1.0

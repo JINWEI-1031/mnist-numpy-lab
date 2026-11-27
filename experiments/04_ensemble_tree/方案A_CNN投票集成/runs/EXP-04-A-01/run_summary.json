@@ -1,0 +1,73 @@
+{
+ "exp_id": "EXP-04-A-01",
+ "route": "04",
+ "scheme": "A",
+ "level": "L0",
+ "change_point": "整体切换自 路线04 文档方案 A（Extra-Trees）→ 同族 CNN 等权硬投票集成",
+ "split": "48k/12k",
+ "split_seed": 20241005,
+ "n_val": 12000,
+ "base_from": "03-A-04（56 错 / 0.995333）作为对照基线",
+ "member_err_no_tta": {
+  "A": 56,
+  "B": 66,
+  "C": 58,
+  "D": 82,
+  "E": 95
+ },
+ "primary_tta_err": 51,
+ "ens_no_tta_err": 42,
+ "ens_tta_err": 40,
+ "val_acc": 0.9966666666666667,
+ "tie_count": 2,
+ "mcnemar_vs_A_no_tta": {
+  "b": 16,
+  "c": 2,
+  "chi2": 9.38888888888889,
+  "p_two": 0.001312255859375
+ },
+ "mcnemar_vs_A_final": {
+  "b": 20,
+  "c": 4,
+  "chi2": 9.375,
+  "p_two": 0.001543879508972168
+ },
+ "members": [
+  {
+   "tag": "A",
+   "role": "primary",
+   "variant": "M",
+   "run": "A",
+   "expect_err": 56
+  },
+  {
+   "tag": "B",
+   "role": "member",
+   "variant": "B",
+   "run": "B",
+   "expect_err": 66
+  },
+  {
+   "tag": "C",
+   "role": "member",
+   "variant": "M",
+   "run": "C",
+   "expect_err": 58
+  },
+  {
+   "tag": "D",
+   "role": "member",
+   "variant": "M",
+   "run": "D",
+   "expect_err": 82
+  },
+  {
+   "tag": "E",
+   "role": "member",
+   "variant": "M",
+   "run": "E",
+   "expect_err": 95
+  }
+ ],
+ "tta_views": 9
+}

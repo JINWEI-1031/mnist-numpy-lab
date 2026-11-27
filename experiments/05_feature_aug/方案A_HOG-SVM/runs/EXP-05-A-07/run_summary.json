@@ -1,0 +1,47 @@
+{
+  "exp_id": "EXP-05-A-07",
+  "tag": "L1:增强x4->x0",
+  "val_acc": 0.9854166666666667,
+  "val_err_n": 175,
+  "val_loss": 0.053726711635414044,
+  "train_acc": 0.9892083333333334,
+  "train_loss": 0.043064451912785184,
+  "gap": 0.0037916666666666377,
+  "val_viol_rate": 0.055,
+  "epochs": 20,
+  "batch": 512,
+  "lam": 1e-05,
+  "pca_k": 200,
+  "aug_mult": 0,
+  "parts": "hog,proj,zoning,moment",
+  "n_train_aug": 48000,
+  "n_val": 12000,
+  "params": 2000,
+  "train_sec": 3.1,
+  "total_sec": 33.5,
+  "epoch_sec_med": 0.12,
+  "peak_mem_mb": 1337.8,
+  "model_mb": 0.427,
+  "best_epoch": 19,
+  "best_val_acc": 0.986,
+  "p0_stats": {
+    "crop_resize": {
+      "dead": 0,
+      "scale_mean": 1.001153667633103,
+      "scale_p05": 1.0,
+      "scale_p95": 1.0
+    },
+    "deskew": {
+      "n": 8192,
+      "mode": "horizontal",
+      "clip": 0.35,
+      "skipped": 189,
+      "skip_ratio": 0.0230712890625,
+      "dead_img": 0,
+      "alpha_deg_abs_mean": 11.583948679475732,
+      "alpha_deg_abs_p95": 20.05352282957881,
+      "alpha_deg_abs_max": 20.05352282957881
+    },
+    "p0_sec": 122.98379200001364
+  }
+}

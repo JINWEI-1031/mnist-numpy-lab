@@ -1,0 +1,30 @@
+algo,variant,key_hparams,val_acc,val_err,n_val,fit_sec,predict_val_sec,predict_10k_sec,peak_mem_mb,n_proto,note
+softmax,B-smoke,adam;lr0.003;bs256;l2=0.0001;8ep;augx2;std=per_pixel,0.8906,0.1094,2001,1.6,0.00,,283,11998,
+softmax,B,adam;lr0.003;bs256;l2=0.0001;7ep;augx2;std=per_pixel,0.8992,0.1008,12000,8.4,0.01,,385,96000,
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;60ep;augx2;std=per_pixel,0.9011,0.0989,12000,86.8,0.01,,385,96000,诊断：关闭早停，跑满60ep
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;20ep;augx1;std=none,0.9245,0.0755,12000,16.3,0.01,,349,48000,diag20ep --aug 1 --std_mode none
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;20ep;augx1;std=per_pixel,0.9201,0.0799,12000,16.7,0.01,,349,48000,diag20ep --aug 1 --std_mode per_pixel
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;20ep;augx2;std=none,0.9063,0.0937,12000,44.3,0.01,,385,96000,diag20ep: aug2 std_none
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;20ep;augx2;std=none,0.9063,0.0937,12000,32.4,0.01,,385,96000,diag20ep aug2 std_none
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0001;20ep;augx2;std=none,0.9063,0.0937,12000,32.8,0.01,,385,96000,diag20ep aug2 std_none
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0;15ep;augx2;std=none,0.9058,0.0942,12000,27.9,0.01,,385,96000,diag: aug2 none l2=0
+softmax,B-diag,adam;lr0.003;bs256;l2=0.0;15ep;augx1;std=none,0.9243,0.0757,12000,13.9,0.02,,349,48000,diag: aug1 none l2=0
+softmax,B,adam;lr0.003;bs256;l2=0.0001;14ep;augx1;std=per_pixel,0.9201,0.0799,12000,12.9,0.01,,349,48000,EXP-01-B-02 aug1
+softmax,B,adam;lr0.003;bs256;l2=0.0001;19ep;augx1;std=none,0.9245,0.0755,12000,18.4,0.01,,349,48000,EXP-01-B-03 std=none
+softmax,B,adam;lr0.003;bs256;l2=0.0001;9ep;augx1;std=global,0.9197,0.0803,12000,5.5,0.01,,349,48000,EXP-01-B-03 std=global
+softmax,B,adam;lr0.003;bs256;l2=0.0001;19ep;augx1;std=none,0.9245,0.0755,12000,11.3,0.01,,349,48000,EXP-01-B-03 定档 aug1+std_none
+softmax,B,adam;lr0.003;bs256;l2=0.0001;19ep;augx1;std=none,0.9245,0.0755,12000,12.2,0.01,,349,48000,EXP-01-B-03 定档复跑（可复现性核对）
+softmax,B,adam;lr0.003;bs256;l2=0.0001;19ep;augx1;std=none,0.9245,0.0755,12000,16.5,0.01,,349,48000,EXP-01-B-03 定档复跑2（修复图字体）
+softmax,B,adam;lr0.01;bs256;l2=0.0001;13ep;augx1r2;std=none,0.9197,0.0803,12000,8.0,0.00,,349,48000,EXP-01-B-04 --lr 0.01
+softmax,B,adam;lr0.001;bs256;l2=0.0001;30ep;augx1r2;std=none,0.9237,0.0763,12000,14.5,0.00,,349,48000,EXP-01-B-04 --lr 0.001
+softmax,B,adam;lr0.003;bs256;l2=0.0;19ep;augx1r2;std=none,0.9243,0.0757,12000,10.6,0.00,,349,48000,EXP-01-B-05/06 --l2 0
+softmax,B,adam;lr0.003;bs256;l2=0.001;19ep;augx1r2;std=none,0.9172,0.0828,12000,9.6,0.00,,349,48000,EXP-01-B-05/06 --l2 0.001
+softmax,B,adam;lr0.003;bs256;l2=0.01;9ep;augx1r2;std=none,0.8974,0.1026,12000,4.5,0.00,,349,48000,EXP-01-B-05/06 --l2 0.01
+softmax,B,adam;lr0.003;bs64;l2=0.0001;13ep;augx1r2;std=none,0.9207,0.0793,12000,3.6,0.01,,349,48000,EXP-01-B-05/06 --batch_size 64
+softmax,B,adam;lr0.003;bs128;l2=0.0001;13ep;augx1r2;std=none,0.9223,0.0777,12000,6.8,0.01,,349,48000,EXP-01-B-05/06 --batch_size 128
+softmax,B,adam;lr0.003;bs512;l2=0.0001;33ep;augx1r2;std=none,0.9237,0.0763,12000,16.2,0.00,,349,48000,EXP-01-B-05/06 --batch_size 512
+softmax,B,momentum;lr0.003;bs256;l2=0.0001;60ep;augx1r2;std=none,0.9135,0.0865,12000,30.5,0.01,,349,48000,EXP-01-B-07/08/09 --optimizer momentum
+softmax,B,momentum;lr0.05;bs256;l2=0.0001;29ep;augx1r2;std=none,0.9222,0.0778,12000,13.8,0.00,,349,48000,EXP-01-B-07/08/09 --optimizer momentum --lr 0.05
+softmax,B,momentum;lr0.1;bs256;l2=0.0001;17ep;augx1r2;std=none,0.9202,0.0798,12000,8.3,0.00,,349,48000,EXP-01-B-07/08/09 --optimizer momentum --lr 0.1
+softmax,B,adam;lr0.003;bs256;l2=0.0001;13ep;augx2r1;std=none,0.9211,0.0789,12000,12.7,0.00,,385,96000,EXP-01-B-07/08/09 --aug 2 --shift_range 1
+softmax,B,adam;lr0.003;bs256;l2=0.0001;100ep;augx1r2;std=none,0.9245,0.0755,12000,39.9,0.00,,349,48000,EXP-01-B-10 早停关闭+100ep预算复核

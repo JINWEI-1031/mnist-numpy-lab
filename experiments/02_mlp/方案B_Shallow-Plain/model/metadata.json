@@ -1,0 +1,54 @@
+{
+  "route": "02_mlp",
+  "plan": "B_Shallow-Plain",
+  "layer_dims": [
+    784,
+    512,
+    256,
+    10
+  ],
+  "mu_train": 0.1305268108844757,
+  "std_train": 0.3079438805580139,
+  "standardize_mode": "global",
+  "polarity_rule": "border2px_mean > center20x20_mean → 反相",
+  "preproc_version": "02mlp_b_v1",
+  "dropout_keep_p": 0.9,
+  "label_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seed": 20241005,
+  "val_frac": 0.2,
+  "n_train": null,
+  "n_val": null,
+  "hyperparams": {
+    "opt": "adam",
+    "lr": 0.001,
+    "lr_min": 1e-05,
+    "l2": 0.0001,
+    "batch": 128,
+    "epochs": 50,
+    "patience": 8
+  },
+  "best": {
+    "val_loss": 0.06202250798543294,
+    "epoch": 47,
+    "val_acc": 0.9853333333333333
+  },
+  "extra": {
+    "epoch": 47
+  },
+  "versions": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "platform": "Windows-10-10.0.19045-SP0"
+  }
+}

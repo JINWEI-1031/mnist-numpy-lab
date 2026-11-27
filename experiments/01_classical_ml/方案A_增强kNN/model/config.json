@@ -1,0 +1,65 @@
+{
+  "env": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "platform": "win32"
+  },
+  "algo": "knn",
+  "variant": "A++-final",
+  "k": 9,
+  "weights": "linear",
+  "metric": "sqeuclidean",
+  "pca_dim": 64,
+  "aug_factor": 9,
+  "shift_set": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "n_proto": 432000,
+  "pca_fit_on": "aug",
+  "seed": 20241005,
+  "val_acc": 0.9889166666666667,
+  "n_val": 12000,
+  "tie_break": "smallest_label",
+  "proto_order": "original_index_ascending",
+  "preprocessing_order": "load(uint8,28,28)>polarity>/255>deskew>center>[blur]>reshape784>pca",
+  "deskew": true,
+  "center": true,
+  "blur": false,
+  "deskew_mode": "horizontal",
+  "alpha_clip": 0.5
+}

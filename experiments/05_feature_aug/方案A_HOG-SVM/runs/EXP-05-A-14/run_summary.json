@@ -1,0 +1,47 @@
+{
+  "exp_id": "EXP-05-A-14",
+  "tag": "L1:去斜不限幅",
+  "val_acc": 0.9885,
+  "val_err_n": 138,
+  "val_loss": 0.04835776175335209,
+  "train_acc": 0.98505,
+  "train_loss": 0.05870634216801583,
+  "gap": -0.003450000000000064,
+  "val_viol_rate": 0.05075,
+  "epochs": 20,
+  "batch": 512,
+  "lam": 1e-05,
+  "pca_k": 200,
+  "aug_mult": 4,
+  "parts": "hog,proj,zoning,moment",
+  "n_train_aug": 240000,
+  "n_val": 12000,
+  "params": 5150,
+  "train_sec": 45.1,
+  "total_sec": 175.0,
+  "epoch_sec_med": 2.11,
+  "peak_mem_mb": 1720.5,
+  "model_mb": 0.047,
+  "best_epoch": 12,
+  "best_val_acc": 0.9891666666666666,
+  "p0_stats": {
+    "crop_resize": {
+      "dead": 0,
+      "scale_mean": 1.001153667633103,
+      "scale_p05": 1.0,
+      "scale_p95": 1.0
+    },
+    "deskew": {
+      "n": 8192,
+      "mode": "horizontal",
+      "clip": "none",
+      "skipped": 189,
+      "skip_ratio": 0.0230712890625,
+      "dead_img": 0,
+      "alpha_deg_abs_mean": 13.24769553609725,
+      "alpha_deg_abs_p95": 30.952229580620138,
+      "alpha_deg_abs_max": 55.865961386104836
+    },
+    "p0_sec": 35.52184500001022
+  }
+}
