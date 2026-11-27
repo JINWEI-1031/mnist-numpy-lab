@@ -1,0 +1,61 @@
+{
+  "exp_id": "EXP-05-A-03",
+  "tag": "L0 定档：文档默认超参",
+  "cfg": {
+    "seed": "20241005",
+    "deskew_on": "True",
+    "center_on": "True",
+    "crop_on": "True",
+    "deskew_mode": "horizontal",
+    "deskew_clip": "0.35",
+    "aug_mult": "4",
+    "aug_seed": "20241005",
+    "aug_block": "4096",
+    "parts": "['hog', 'proj', 'zoning', 'moment']",
+    "pca_k": "200",
+    "l2": "True",
+    "lam": "0.0001",
+    "epochs": "20",
+    "batch": "512",
+    "schedule": "pegasos",
+    "delta": "1.0",
+    "svm_seed": "20241005",
+    "n_train": "None",
+    "n_val": "None"
+  },
+  "pca_k": 200,
+  "parts": [
+    "hog",
+    "proj",
+    "zoning",
+    "moment"
+  ],
+  "deskew_mode": "horizontal",
+  "deskew_clip": "0.35",
+  "seed": 20241005,
+  "aug_seed": 20241005,
+  "svm_seed": 20241005,
+  "n_train_orig": 48000,
+  "n_train_aug": 240000,
+  "n_val": 12000,
+  "p0_stats": {
+    "crop_resize": {
+      "dead": 0,
+      "scale_mean": 1.001153667633103,
+      "scale_p05": 1.0,
+      "scale_p95": 1.0
+    },
+    "deskew": {
+      "n": 8192,
+      "mode": "horizontal",
+      "clip": 0.35,
+      "skipped": 189,
+      "skip_ratio": 0.0230712890625,
+      "dead_img": 0,
+      "alpha_deg_abs_mean": 11.583948679475732,
+      "alpha_deg_abs_p95": 20.05352282957881,
+      "alpha_deg_abs_max": 20.05352282957881
+    },
+    "p0_sec": 38.93722779999371
+  }
+}

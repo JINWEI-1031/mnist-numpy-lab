@@ -1,0 +1,2 @@
+name,K,acc_prob,err_prob,net_gain,acc_logit,err_logit,mc_b,mc_c,mc_chi2,mc_p_two,sec
+rand16,16,0.995333,56,0,0.995500,54,13,13,0.0385,1,805.7

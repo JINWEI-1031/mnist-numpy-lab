@@ -1,0 +1,1538 @@
+[
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/augment.py",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/augment.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/common.py",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/common.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/knn.py",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/knn.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/preprocess.py",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/preprocess.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/results.csv",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/results.csv"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/split_idx.npz",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/split_idx.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/train.py",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/train.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/val_errors.npz",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/val_errors.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/model/config.json",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/model/config.json"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/model/knn_protos.npz",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/model/knn_protos.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案A_增强kNN/model/pca.npz",
+    "published": "experiments/01_classical_ml/方案A_增强kNN/model/pca.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/common.py",
+    "published": "experiments/01_classical_ml/方案B_Softmax/common.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/curves.npz",
+    "published": "experiments/01_classical_ml/方案B_Softmax/curves.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/loss_curve.png",
+    "published": "experiments/01_classical_ml/方案B_Softmax/loss_curve.png"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/preprocess.py",
+    "published": "experiments/01_classical_ml/方案B_Softmax/preprocess.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/results.csv",
+    "published": "experiments/01_classical_ml/方案B_Softmax/results.csv"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/softmax.py",
+    "published": "experiments/01_classical_ml/方案B_Softmax/softmax.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/split_idx.npz",
+    "published": "experiments/01_classical_ml/方案B_Softmax/split_idx.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/train.py",
+    "published": "experiments/01_classical_ml/方案B_Softmax/train.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/val_errors.npz",
+    "published": "experiments/01_classical_ml/方案B_Softmax/val_errors.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/model/config.json",
+    "published": "experiments/01_classical_ml/方案B_Softmax/model/config.json"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/model/softmax.npz",
+    "published": "experiments/01_classical_ml/方案B_Softmax/model/softmax.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案B_Softmax/model/std.npz",
+    "published": "experiments/01_classical_ml/方案B_Softmax/model/std.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/common.py",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/common.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/curves.npz",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/curves.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/loss_curve.png",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/loss_curve.png"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/preprocess.py",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/preprocess.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/results.csv",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/results.csv"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/split_idx.npz",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/split_idx.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/svm.py",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/svm.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/train.py",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/train.py"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/val_errors.npz",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/val_errors.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/model/config.json",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/model/config.json"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/model/std.npz",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/model/std.npz"
+  },
+  {
+    "source": "experiments/01_classical_ml/方案C_线性SVM/model/svm.npz",
+    "published": "experiments/01_classical_ml/方案C_线性SVM/model/svm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/common.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/common.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/eval_model.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/eval_model.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/eval_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/eval_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/gradcheck.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/gradcheck.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/loss_curve.png",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/loss_curve.png"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/mlp.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/mlp.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/plot_curves.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/plot_curves.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/preprocess.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/preprocess.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/split_idx.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/split_idx.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/train.py",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/train.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/split_idx.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/split_idx.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-01_L0/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-02_noearly/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed11111/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed22222/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-03_seed33333/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-04_monitor-valacc-p8/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-05_monitor-valacc-p10/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-06_minepochs40/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-07_patience20/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/cm.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/curves.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/results.csv",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/run_summary.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/val_errors.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/metadata.json",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/params.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案A_BN-Deep-MLP/runs/EXP-02-A-08_cosine30/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/cm.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/cm.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/common.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/common.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/curves.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/curves.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/eval_model.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/eval_model.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/eval_summary.json",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/eval_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/gradcheck.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/gradcheck.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/loss_curve.png",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/loss_curve.png"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/mlp.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/mlp.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/plot_curves.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/plot_curves.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/preprocess.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/preprocess.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/results.csv",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/results.csv"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/run_summary.json",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/run_summary.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/split_idx.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/split_idx.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/train.py",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/train.py"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/val_errors.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/val_errors.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/model/metadata.json",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/model/metadata.json"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/model/params.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/model/params.npz"
+  },
+  {
+    "source": "experiments/02_mlp/方案B_Shallow-Plain/model/standardizer.npz",
+    "published": "experiments/02_mlp/方案B_Shallow-Plain/model/standardizer.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/augment.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/augment.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/cnn.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/cnn.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/common.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/common.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/elastic.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/elastic.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/gradcheck.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/gradcheck.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/layers.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/layers.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/loss.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/loss.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/make_split.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/make_split.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/optim.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/optim.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/preprocess.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/preprocess.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/split_idx.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/split_idx.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/summary.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/summary.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/train.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/train.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/tta_eval.py",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/tta_eval.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/cm.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/cm.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/curves.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/run_summary.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/val_errors.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/val_errors.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/model/params.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/model/preproc.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-03/model/preproc.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/cm.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/cm.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/curves.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/run_summary.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/val_errors.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/val_errors.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/model/params.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/model/preproc.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04/model/preproc.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/curves.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/run_summary.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/model/params.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/model/preproc.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-04-REPRO-20261019/model/preproc.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_preds.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_preds.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_results.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_results.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_results.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/tta_results.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_preds.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_preds.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_results.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_results.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_results.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p1/tta_results.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_preds.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_preds.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_results.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_results.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_results.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p2/tta_results.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_preds.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_preds.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_results.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_results.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_results.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p3/tta_results.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_preds.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_preds.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_results.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_results.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_results.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-05/p4/tta_results.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/cm.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/cm.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/curves.csv",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/pred_val.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/pred_val.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/run_summary.json",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/val_errors.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/val_errors.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/model/params.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/model/preproc.npz",
+    "published": "experiments/03_cnn/方案A_Modern-LeNet/runs/EXP-03-A-06/model/preproc.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/augment.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/augment.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/cnn.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/cnn.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/common.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/common.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/elastic.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/elastic.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/gradcheck.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/gradcheck.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/layers.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/layers.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/loss.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/loss.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/make_split.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/make_split.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/optim.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/optim.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/preprocess.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/preprocess.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/split_idx.npz",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/split_idx.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/summary.csv",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/summary.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/train.py",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/train.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/cm.npz",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/cm.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/curves.csv",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/run_summary.json",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/val_errors.npz",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/val_errors.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/model/params.npz",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/model/preproc.npz",
+    "published": "experiments/03_cnn/方案B_Ciresan-MC/runs/EXP-03-B-03/model/preproc.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/augment.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/augment.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/cnn.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/cnn.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/common.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/common.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/elastic.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/elastic.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/gradcheck.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/gradcheck.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/layers.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/layers.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/loss.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/loss.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/make_split.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/make_split.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/optim.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/optim.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/preprocess.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/preprocess.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/split_idx.npz",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/split_idx.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/summary.csv",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/summary.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/train.py",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/train.py"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/cm.npz",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/cm.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/curves.csv",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/curves.csv"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/run_summary.json",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/run_summary.json"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/val_errors.npz",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/val_errors.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/model/params.npz",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/model/params.npz"
+  },
+  {
+    "source": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/model/preproc.npz",
+    "published": "experiments/03_cnn/方案C_NIN-Micro/runs/EXP-03-C-01/model/preproc.npz"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/ensemble.py",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/ensemble.py"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/eval_val.py",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/eval_val.py"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/cm.npz",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/cm.npz"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/member_preds.npz",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/member_preds.npz"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/run_summary.json",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/run_summary.json"
+  },
+  {
+    "source": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/val_errors.npz",
+    "published": "experiments/04_ensemble_tree/方案A_CNN投票集成/runs/EXP-04-A-01/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/ablate.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/ablate.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/augment.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/augment.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/common.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/common.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/features.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/features.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/pipeline.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/pipeline.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/preprocess.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/preprocess.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/selftest.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/selftest.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/split_idx.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/split_idx.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/summary.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/summary.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/svm.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/svm.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/train.py",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/train.py"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03_gap分解.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03_gap分解.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04_超参网格.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04_超参网格.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-05_特征消融阶梯.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-05_特征消融阶梯.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-03/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-04/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-07/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-08/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-09/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-10/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-11/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-12/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-13/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-14/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-15/model/svm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/cm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/cm.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/curves.csv",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/curves.csv"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/loss_curve.png",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/loss_curve.png"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/run_summary.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/run_summary.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/val_errors.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/val_errors.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/val_pred.npy",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/val_pred.npy"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/meta.json",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/meta.json"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/pipeline.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/pipeline.npz"
+  },
+  {
+    "source": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/svm.npz",
+    "published": "experiments/05_feature_aug/方案A_HOG-SVM/runs/EXP-05-A-16/model/svm.npz"
+  },
+  {
+    "source": "submit/student_id/model_definition.py",
+    "published": "inference/cnn/model_definition.py"
+  },
+  {
+    "source": "submit/student_id/submission.py",
+    "published": "inference/cnn/submission.py"
+  },
+  {
+    "source": "submit/student_id/train.py",
+    "published": "inference/cnn/train.py"
+  },
+  {
+    "source": "submit/student_id/model/params.npz",
+    "published": "inference/cnn/model/params.npz"
+  },
+  {
+    "source": "submit/student_id/model/preproc.npz",
+    "published": "inference/cnn/model/preproc.npz"
+  },
+  {
+    "source": "new_submit/student_id/model_definition.py",
+    "published": "inference/mlp/model_definition.py"
+  },
+  {
+    "source": "new_submit/student_id/submission.py",
+    "published": "inference/mlp/submission.py"
+  },
+  {
+    "source": "new_submit/student_id/train.py",
+    "published": "inference/mlp/train.py"
+  },
+  {
+    "source": "new_submit/student_id/model/params.npz",
+    "published": "inference/mlp/model/params.npz"
+  },
+  {
+    "source": "new_submit/student_id/model/preproc.npz",
+    "published": "inference/mlp/model/preproc.npz"
+  }
+]

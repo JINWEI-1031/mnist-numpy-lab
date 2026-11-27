@@ -1,0 +1,4 @@
+exp_id,route,scheme,variant,level,change_point,seed,split,n_train,n_val,val_acc,val_err_n,val_loss,best_epoch,test_acc,epochs,batch,lr,wd,dropout,aug,params,train_sec,epoch_sec_med,peak_mem_mb,model_mb,note
+EXP-03-B-SMOKE,03,B,B,L0,整体切换自 方案 A,20241005,48k/12k,71994,2047,0.9829018075232047,35,0.06119391809863234,2,,2,100,0.05,0.0005,0.5,5,316340,864.6,,2399,,smoke
+EXP-03-B-SMOKE-T2,03,B,B,L0,整体切换自 方案 A,20241005,48k/12k,71994,2047,0.9819247679531021,37,0.06192697171880725,1,,1,100,0.05,0.0005,0.5,5,316340,370.8,,2399,,smoke
+EXP-03-B-03,03,B,B,L0,整体切换自 方案 A,20241005,48k/12k,288000,12000,0.9945,66,0.02645766540368398,13,,18,100,0.05,0.0005,0.5,5,316340,16310.6,,3312,, 早停@18

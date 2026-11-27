@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-28",
+  "python": "3.11.4",
+  "numpy": "1.26.4",
+  "checks": [
+    {
+      "name": "python_syntax",
+      "passed": true,
+      "files": 82
+    },
+    {
+      "name": "cli_help",
+      "passed": true,
+      "entries": 13
+    },
+    {
+      "name": "json_parse",
+      "passed": true,
+      "files": 76
+    },
+    {
+      "name": "numeric_archives",
+      "passed": true,
+      "files": 161
+    },
+    {
+      "name": "knn_byte_exact_reassembly",
+      "passed": true,
+      "bytes": 112752762
+    },
+    {
+      "name": "research_split_consistency",
+      "passed": true,
+      "files": 9,
+      "train": 48000,
+      "validation": 12000
+    },
+    {
+      "name": "five_cnn_members_and_tta_voting",
+      "passed": true,
+      "images": 24,
+      "matches_archived_predictions": true
+    },
+    {
+      "name": "cnn_png_csv_interface",
+      "passed": true,
+      "images": 12
+    },
+    {
+      "name": "mlp_png_csv_interface",
+      "passed": true,
+      "images": 12
+    },
+    {
+      "name": "cnn_full_validation",
+      "passed": true,
+      "images": 12000,
+      "errors": 56,
+      "accuracy": 0.9953333333333333
+    },
+    {
+      "name": "mlp_full_validation",
+      "passed": true,
+      "images": 12000,
+      "errors": 182,
+      "accuracy": 0.9848333333333333
+    },
+    {
+      "name": "knn_actual_reassembly",
+      "passed": true,
+      "bytes": 112752762
+    },
+    {
+      "name": "hog_existing_selftests",
+      "passed": true
+    }
+  ],
+  "retrained": false,
+  "public_test_evaluated": false
+}

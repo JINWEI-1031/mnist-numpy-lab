@@ -1,0 +1,26 @@
+algo,variant,key_hparams,val_acc,val_err,n_val,fit_sec,predict_val_sec,predict_10k_sec,peak_mem_mb,n_proto,note
+linear_svm,C-smoke,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.0001;8ep;augx2r2;std=per_pixel,0.8536,0.1464,2001,1.2,0.00,,283,11998,
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.0001;26ep;augx2r2;std=per_pixel,0.8966,0.1034,12000,35.7,0.01,,385,96000,C-01 L0原样
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=1e-05;26ep;augx2r2;std=per_pixel,0.8966,0.1034,12000,41.2,0.01,,385,96000,C-02 lam=1e-5
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=3e-05;26ep;augx2r2;std=per_pixel,0.8966,0.1034,12000,36.3,0.01,,385,96000,C-02 lam=3e-5
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.0003;26ep;augx2r2;std=per_pixel,0.8967,0.1033,12000,31.1,0.01,,385,96000,C-02 lam=3e-4
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.001;26ep;augx2r2;std=per_pixel,0.8966,0.1034,12000,27.7,0.01,,385,96000,C-02 lam=1e-3
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.01;26ep;augx2r2;std=per_pixel,0.8967,0.1033,12000,29.0,0.01,,385,96000,C-02 lam=1e-2
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.001;bs256;lam=0.0001;35ep;augx1r2;std=per_pixel,0.9146,0.0854,12000,21.2,0.00,,349,48000,C-03 aug x1
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.01;bs256;lam=0.0001;12ep;augx1r2;std=per_pixel,0.9163,0.0837,12000,6.8,0.00,,349,48000,C-04 lr=1e-2
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.003;bs256;lam=0.0001;27ep;augx1r2;std=per_pixel,0.9170,0.0830,12000,15.7,0.01,,349,48000,C-04 lr=3e-3
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.0003;bs256;lam=0.0001;60ep;augx1r2;std=per_pixel,0.9111,0.0889,12000,34.3,0.01,,349,48000,C-04 lr=3e-4
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.003;bs256;lam=0.0001;28ep;augx1r2;std=global,0.9179,0.0821,12000,19.4,0.01,,350,48000,C-05 std=global
+linear_svm,C,sgd;proj=fro;loss=ww;lr0.003;bs256;lam=0.0001;60ep;augx1r2;std=none,0.9131,0.0869,12000,36.8,0.01,,349,48000,C-05 std=none
+linear_svm,C,pegasos;proj=fro;loss=ww;lr0.003;bs256;lam=0.0001;16ep;augx1r2;std=per_pixel,0.8812,0.1188,12000,17.0,0.01,,349,48000,C-06 pegasos
+linear_svm,C,sgd;proj=off;loss=ww;lr0.003;bs256;lam=0.0001;27ep;augx1r2;std=per_pixel,0.9170,0.0830,12000,17.2,0.01,,349,48000,C-07 proj=off
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=0.0001;43ep;augx1r2;std=per_pixel,0.9205,0.0795,12000,24.5,0.00,,349,48000,C-08 loss=cs
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=1e-05;46ep;augx1r2;std=per_pixel,0.9206,0.0794,12000,30.8,0.01,,349,48000,C-09 lam=1e-5(cs)
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=0.001;46ep;augx1r2;std=per_pixel,0.9208,0.0792,12000,31.0,0.01,,349,48000,C-09 lam=1e-3(cs)
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=0.01;60ep;augx1r2;std=per_pixel,0.9217,0.0783,12000,35.6,0.01,,349,48000,C-09 lam=1e-2(cs)
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.01;bs256;lam=0.0001;23ep;augx1r2;std=per_pixel,0.9217,0.0783,12000,13.8,0.00,,349,48000,C-10 lr=1e-2(cs)
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.0003;bs256;lam=0.0001;60ep;augx1r2;std=per_pixel,0.9043,0.0957,12000,34.9,0.01,,349,48000,C-10 lr=3e-4(cs)
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs64;lam=0.0001;35ep;augx1r2;std=per_pixel,0.9223,0.0777,12000,10.7,0.01,,349,48000,C-11 bs=64
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs1024;lam=0.0001;60ep;augx1r2;std=per_pixel,0.9157,0.0843,12000,30.8,0.01,,349,48000,C-11 bs=1024
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=0.0001;100ep;augx1r2;std=per_pixel,0.9219,0.0781,12000,60.4,0.01,,349,48000,C-12 早停关闭100ep
+linear_svm,C,sgd;proj=fro;loss=cs;lr0.003;bs256;lam=0.0001;43ep;augx1r2;std=per_pixel,0.9205,0.0795,12000,26.2,0.01,,349,48000,C-13 定档

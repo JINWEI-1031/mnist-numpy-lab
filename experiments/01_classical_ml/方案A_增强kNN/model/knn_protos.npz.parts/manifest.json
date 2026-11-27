@@ -1,0 +1,42 @@
+{
+  "target": "knn_protos.npz",
+  "bytes": 112752762,
+  "sha256": "d3260d4925fb0bc0c7b545b392cce0dacebd3d125bd0af18a31e6a03163f3d09",
+  "parts": [
+    {
+      "file": "part-000.bin",
+      "bytes": 16777216,
+      "sha256": "6becd050791114cc1dcda54ffa7d2a2a2a2ff4999a01359ee95d5e5379cca102"
+    },
+    {
+      "file": "part-001.bin",
+      "bytes": 16777216,
+      "sha256": "c4ba1f4ee7fb3edd85dcc695c5e3ba82dcf6a12877fa0d2e14a86e04ae8828a4"
+    },
+    {
+      "file": "part-002.bin",
+      "bytes": 16777216,
+      "sha256": "06d54ddd86a937b371cab1c6aec188579661fb200616af6bfb2be751b6c6186f"
+    },
+    {
+      "file": "part-003.bin",
+      "bytes": 16777216,
+      "sha256": "7dcfb1e83fd759034427eecb64e3b6ab127d22a32d8ef45145743b20366058f7"
+    },
+    {
+      "file": "part-004.bin",
+      "bytes": 16777216,
+      "sha256": "1ad1f3b9a7b3f664e9cdf8e41fd84da93fd50bc7fc38b631c00c2ad43fd90901"
+    },
+    {
+      "file": "part-005.bin",
+      "bytes": 16777216,
+      "sha256": "64e7321bc8e01452ce727d36d67b16e6bb4d0ae779a5b475ef7ef15c8e920683"
+    },
+    {
+      "file": "part-006.bin",
+      "bytes": 12089466,
+      "sha256": "f82bd74ca388ee1d5779a035884e2aa44d5aca2b45bd98b26d33888451f4a767"
+    }
+  ]
+}

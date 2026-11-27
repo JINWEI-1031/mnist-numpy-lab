@@ -1,0 +1,43 @@
+{
+  "env": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "platform": "win32"
+  },
+  "algo": "softmax_multinomial_logreg",
+  "variant": "B",
+  "n_features": 784,
+  "n_classes": 10,
+  "l2": 0.0001,
+  "optimizer": "adam",
+  "lr": 0.003,
+  "batch_size": 256,
+  "epochs_config": 60,
+  "epochs_ran": 19,
+  "best_epoch": 14,
+  "patience": 5,
+  "aug_factor": 1,
+  "aug_shifts": "none（不做增强）",
+  "std_fit_on": "aug",
+  "seed": 20241005,
+  "val_acc": 0.9245,
+  "n_val": 12000,
+  "best_val_acc": 0.9245,
+  "grad_check": {
+    "n_sample": 20,
+    "n_probe_W": 20,
+    "n_probe_b": 5,
+    "eps": 1e-05,
+    "max_rel_W": 5.6216808985709577e-11,
+    "mean_rel_W": 1.479651050852135e-11,
+    "max_rel_b": 2.1754561693732022e-11,
+    "mean_rel_b": 8.878311627547042e-12,
+    "passed": true
+  },
+  "preprocessing_order": "load(uint8,28,28)>polarity>/255>[train:aug]>standardize>reshape784",
+  "standardize_mode": "none",
+  "sigma_floor": 0.1,
+  "deskew": false,
+  "pca": false,
+  "whitening": false
+}

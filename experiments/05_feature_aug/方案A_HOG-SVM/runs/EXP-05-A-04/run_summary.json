@@ -1,0 +1,47 @@
+{
+  "exp_id": "EXP-05-A-04",
+  "tag": "L1：λ 1e-4→1e-5（文档§7.6第1步网格选出）",
+  "val_acc": 0.9865,
+  "val_err_n": 162,
+  "val_loss": 0.052259814033329854,
+  "train_acc": 0.9812291666666667,
+  "train_loss": 0.06570761631386421,
+  "gap": -0.005270833333333336,
+  "val_viol_rate": 0.05366666666666667,
+  "epochs": 20,
+  "batch": 512,
+  "lam": 1e-05,
+  "pca_k": 200,
+  "aug_mult": 4,
+  "parts": "hog,proj,zoning,moment",
+  "n_train_aug": 240000,
+  "n_val": 12000,
+  "params": 2000,
+  "train_sec": 12.5,
+  "total_sec": 15.8,
+  "epoch_sec_med": 0.54,
+  "peak_mem_mb": 1489.1,
+  "model_mb": 0.427,
+  "best_epoch": 10,
+  "best_val_acc": 0.9865,
+  "p0_stats": {
+    "crop_resize": {
+      "dead": 0,
+      "scale_mean": 1.001153667633103,
+      "scale_p05": 1.0,
+      "scale_p95": 1.0
+    },
+    "deskew": {
+      "n": 8192,
+      "mode": "horizontal",
+      "clip": 0.35,
+      "skipped": 189,
+      "skip_ratio": 0.0230712890625,
+      "dead_img": 0,
+      "alpha_deg_abs_mean": 11.583948679475732,
+      "alpha_deg_abs_p95": 20.05352282957881,
+      "alpha_deg_abs_max": 20.05352282957881
+    },
+    "p0_sec": 31.422004899999592
+  }
+}

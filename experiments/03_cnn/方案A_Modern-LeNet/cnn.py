@@ -1,0 +1,191 @@
+"""路线 03 / 方案 A「Modern-LeNet」网络本体，文档 §3.1 架构 + §3.2(h) 总装顺序。
+
+**M 尺寸（默认，文档 §3.1 标准尺寸）**
+    (N,1,28,28)
+     → Conv1 32@3x3 p=1 → BN1 → ReLU → MaxPool2     → (N,32,14,14)
+     → Conv2 64@3x3 p=1 → BN2 → ReLU → MaxPool2     → (N,64,7,7)
+     → Flatten → FC128 → ReLU → Dropout(p_drop=0.3) → FC10 → Softmax+CE
+
+**S 尺寸（降级档，文档 §9.4）**：通道 16/32，Flatten 后**直接 FC10**，无隐藏层、无 Dropout。
+
+可训练参数量（M）：320 + 64 + 18,496 + 128 + 401,536 + 1,290 = **421,706**（文档 §3.1 同值）。
+另有 BN running_mean/running_var 共 96 个 —— **不是可学习参数**，但必须与权重一起
+序列化（文档 §3.8 风险①：漏了推理期会掉 5–20%）。
+
+合规：前向、全部逐层梯度、Adam 更新均手推 + NumPy 实现；无自动微分 / 现成层 / 库优化器。
+"""
+
+import numpy as np
+
+from layers import (BN_EPS, BN_MOMENTUM, bn2d_backward, bn2d_forward, conv_backward,
+                    conv_forward, dropout_backward, fc_backward, fc_forward,
+                    im2col_indices, maxpool_backward, maxpool_forward, relu_backward)
+from optim import learnable_keys
+
+PRESETS = {
+    # 文档 §3.1 标准尺寸
+    "M": dict(c1=32, c2=64, hidden=128, keep_p=0.7),     # Dropout p_drop=0.3 → 保留率 0.7
+    # 文档 §9.4 降级档：单 epoch ~40 s，15 epoch ≈ 10 min，性价比全表最高
+    "S": dict(c1=16, c2=32, hidden=0, keep_p=0.7),
+}
+
+
+# --------------------------------------------------------------------------
+# 参数初始化（§3.6 初始化行 / §3.2(g)）
+# --------------------------------------------------------------------------
+def init_params(variant="M", rng=None, dtype=np.float32, n_channels=1):
+    """He 初始化：W ~ N(0, sqrt(2/d_in))，d_in = C·k_h·k_w；bias=0；γ=1, β=0。
+
+    W 形状约定：卷积 (F,C,kh,kw)（与 `layers.conv_forward` 一致），全连接 (d_in,d_out)
+    （与路线 02 的 Affine 约定一致）。running_mean=0, running_var=1。
+    """
+    cfg = PRESETS[variant]
+    c1, c2 = cfg["c1"], cfg["c2"]
+    params = {}
+
+    for i, (c_in, out_ch) in enumerate(((n_channels, c1), (c1, c2)), start=1):
+        std = np.sqrt(2.0 / (c_in * 3 * 3))
+        params[f"conv{i}_W"] = (rng.standard_normal((out_ch, c_in, 3, 3)) * std).astype(dtype)
+        params[f"conv{i}_b"] = np.zeros(out_ch, dtype=dtype)
+        params[f"gamma{i}"] = np.ones(out_ch, dtype=dtype)
+        params[f"beta{i}"] = np.zeros(out_ch, dtype=dtype)
+        params[f"running_mean{i}"] = np.zeros(out_ch, dtype=dtype)
+        params[f"running_var{i}"] = np.ones(out_ch, dtype=dtype)
+
+    flat_dim = c2 * 7 * 7
+    if cfg["hidden"]:
+        params["fc1_W"] = (rng.standard_normal((flat_dim, cfg["hidden"]))
+                           * np.sqrt(2.0 / flat_dim)).astype(dtype)
+        params["fc1_b"] = np.zeros(cfg["hidden"], dtype=dtype)
+        in_dim = cfg["hidden"]
+    else:
+        in_dim = flat_dim
+    params["fc2_W"] = (rng.standard_normal((in_dim, 10)) * np.sqrt(2.0 / in_dim)).astype(dtype)
+    params["fc2_b"] = np.zeros(10, dtype=dtype)
+    return params
+
+
+def count_params(params):
+    learnable = int(sum(params[k].size for k in learnable_keys(params)))
+    running = int(sum(params[k].size for k in params if k.startswith("running_")))
+    return learnable, running
+
+
+def build_indices(variant="M", H=28, W=28, n_channels=1):
+    """预计算两层的 im2col 索引表（§6.6 优化第 1 条：只依赖形状，不依赖数据）。"""
+    cfg = PRESETS[variant]
+    i1 = im2col_indices(n_channels, H, W, 3, 3, stride=1, pad=1)
+    i2 = im2col_indices(cfg["c1"], H // 2, W // 2, 3, 3, stride=1, pad=1)
+    return (i1, i2)
+
+
+# --------------------------------------------------------------------------
+# 前向（§3.1 层序）
+# --------------------------------------------------------------------------
+def forward(X, params, training=True, rng=None, keep_p=0.7, masks=None,
+            update_running=None, indices=None, variant="M", eps=BN_EPS,
+            momentum=BN_MOMENTUM):
+    """X: (N,C,H,W) NCHW → (logits (N,10), cache)。
+
+    - training=False 时：BN 走 running 统计、Dropout 恒等（**不采样 mask**）。
+    - update_running=None 时沿用 training；梯度校验必须显式传 False（§7.3 坑 2：
+      差分两次前向不得改写 running 统计）。
+    - masks={"dropout": M} 让校验两侧走同一随机路径。
+    """
+    if update_running is None:
+        update_running = training
+    cfg = PRESETS[variant]
+    idx1, idx2 = indices if indices is not None else (None, None)
+    cache = {"training": training, "keep_p": keep_p, "variant": variant}
+
+    # Conv1 → BN1 → ReLU → Pool1
+    Z1, c_conv1 = conv_forward(X, params["conv1_W"], params["conv1_b"], 1, 1, idx1)
+    V1, c_bn1 = bn2d_forward(Z1, params["gamma1"], params["beta1"],
+                             params["running_mean1"], params["running_var1"],
+                             training, update_running, eps, momentum)
+    P1, c_pool1 = maxpool_forward(np.maximum(V1, 0.0), 2, 2, 2)
+
+    # Conv2 → BN2 → ReLU → Pool2
+    Z2, c_conv2 = conv_forward(P1, params["conv2_W"], params["conv2_b"], 1, 1, idx2)
+    V2, c_bn2 = bn2d_forward(Z2, params["gamma2"], params["beta2"],
+                             params["running_mean2"], params["running_var2"],
+                             training, update_running, eps, momentum)
+    P2, c_pool2 = maxpool_forward(np.maximum(V2, 0.0), 2, 2, 2)
+
+    # Flatten（§1.2 C-order）
+    F0 = P2.reshape(P2.shape[0], -1)
+    D1 = H1 = M = fc1_cache = None
+    if cfg["hidden"]:
+        H1, fc1_cache = fc_forward(F0, params["fc1_W"], params["fc1_b"])
+        H1r = np.maximum(H1, 0.0)
+        if training and keep_p < 1.0:
+            M = masks["dropout"] if (masks is not None and "dropout" in masks) else \
+                (rng.random(H1r.shape) < keep_p).astype(H1r.dtype) / keep_p
+            D1 = H1r * M
+        else:
+            D1 = H1r
+    else:
+        D1 = F0
+    logits, fc2_cache = fc_forward(D1, params["fc2_W"], params["fc2_b"])
+
+    cache.update(conv1=c_conv1, bn1=c_bn1, V1=V1, pool1=c_pool1,
+                 conv2=c_conv2, bn2=c_bn2, V2=V2, pool2=c_pool2,
+                 P2_shape=P2.shape, F0=F0, H1=H1, mask=M, fc1=fc1_cache, fc2=fc2_cache)
+    return logits, cache
+
+
+# --------------------------------------------------------------------------
+# 反向（§3.2(h) 总装顺序，由后往前，一层不落）
+# --------------------------------------------------------------------------
+def backward(dlogits, cache, params):
+    """返回 grads，键与**可学习** params 一一对应（不含 running_*）。"""
+    grads = {}
+
+    # 输出层 FC2（§3.2 b）
+    G, grads["fc2_W"], grads["fc2_b"] = fc_backward(dlogits, cache["fc2"])
+    if cache["H1"] is not None:                                  # S 尺寸无隐藏头
+        G = dropout_backward(G, cache["mask"], cache["keep_p"])  # (c)
+        G = relu_backward(G, cache["H1"])                        # (d)
+        G, grads["fc1_W"], grads["fc1_b"] = fc_backward(G, cache["fc1"])  # (b)
+
+    # Flatten 的伴随 = reshape 回 Pool2 输出形状
+    G = G.reshape(cache["P2_shape"])
+    G = maxpool_backward(G, cache["pool2"])                      # (e)
+    G = relu_backward(G, cache["V2"])                            # (d)
+    G, grads["gamma2"], grads["beta2"] = bn2d_backward(G, cache["bn2"])   # (g)
+    G, grads["conv2_W"], grads["conv2_b"] = conv_backward(G, cache["conv2"])  # (f)
+    G = maxpool_backward(G, cache["pool1"])                      # (e)
+    G = relu_backward(G, cache["V1"])                            # (d)
+    G, grads["gamma1"], grads["beta1"] = bn2d_backward(G, cache["bn1"])   # (g)
+    G, grads["conv1_W"], grads["conv1_b"] = conv_backward(G, cache["conv1"])  # (f)
+    grads["dX"] = G                                              # 输入梯度（通常不用，留作调试）
+    return grads
+
+
+# --------------------------------------------------------------------------
+# 评估
+# --------------------------------------------------------------------------
+def evaluate(params, X, y, batch_size=1024, variant="M", indices=None):
+    """training=False 分批评估（BN 走冻结的 running 统计）。"""
+    n = len(y)
+    correct = 0
+    loss_sum = 0.0
+    for s in range(0, n, batch_size):
+        Xb, yb = X[s:s + batch_size], y[s:s + batch_size]
+        logits, _ = forward(Xb, params, training=False, indices=indices, variant=variant)
+        m = logits.max(axis=1, keepdims=True)
+        e = np.exp(logits - m)
+        lse = m + np.log(e.sum(axis=1, keepdims=True))
+        loss_sum += float(np.sum(lse.ravel() - logits[np.arange(len(yb)), yb]))
+        correct += int(np.sum(logits.argmax(axis=1) == yb))
+    acc = correct / n
+    return dict(val_loss=loss_sum / n, val_acc=acc, val_err=1.0 - acc)
+
+
+def predict_batch(params, X, batch_size=1024, variant="M", indices=None):
+    out = np.empty(len(X), dtype=np.int64)
+    for s in range(0, len(X), batch_size):
+        logits, _ = forward(X[s:s + batch_size], params, training=False,
+                            indices=indices, variant=variant)
+        out[s:s + batch_size] = logits.argmax(axis=1)
+    return out

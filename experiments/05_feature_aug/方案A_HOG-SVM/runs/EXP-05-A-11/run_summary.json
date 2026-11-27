@@ -1,0 +1,47 @@
+{
+  "exp_id": "EXP-05-A-11",
+  "tag": "L1:PCA-k256",
+  "val_acc": 0.9858333333333333,
+  "val_err_n": 170,
+  "val_loss": 0.051569988128897404,
+  "train_acc": 0.9828208333333334,
+  "train_loss": 0.06295313797652692,
+  "gap": -0.0030124999999999735,
+  "val_viol_rate": 0.05433333333333333,
+  "epochs": 20,
+  "batch": 512,
+  "lam": 1e-05,
+  "pca_k": 256,
+  "aug_mult": 4,
+  "parts": "hog,proj,zoning,moment",
+  "n_train_aug": 240000,
+  "n_val": 12000,
+  "params": 2560,
+  "train_sec": 26.0,
+  "total_sec": 169.5,
+  "epoch_sec_med": 1.11,
+  "peak_mem_mb": 1538.2,
+  "model_mb": 0.541,
+  "best_epoch": 17,
+  "best_val_acc": 0.9868333333333333,
+  "p0_stats": {
+    "crop_resize": {
+      "dead": 0,
+      "scale_mean": 1.001153667633103,
+      "scale_p05": 1.0,
+      "scale_p95": 1.0
+    },
+    "deskew": {
+      "n": 8192,
+      "mode": "horizontal",
+      "clip": 0.35,
+      "skipped": 189,
+      "skip_ratio": 0.0230712890625,
+      "dead_img": 0,
+      "alpha_deg_abs_mean": 11.583948679475732,
+      "alpha_deg_abs_p95": 20.05352282957881,
+      "alpha_deg_abs_max": 20.05352282957881
+    },
+    "p0_sec": 38.61500769999111
+  }
+}

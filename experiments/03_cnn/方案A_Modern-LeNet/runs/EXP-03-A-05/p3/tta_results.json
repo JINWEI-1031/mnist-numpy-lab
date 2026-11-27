@@ -1,0 +1,73 @@
+{
+  "exp_id": "EXP-03-A-05",
+  "route": "03",
+  "scheme": "A",
+  "variant": "M",
+  "level": "L1",
+  "change_point": "推理侧 TTA（K 视平均）；训练侧零改动、零重训",
+  "seed": 20241005,
+  "split_seed": 20241005,
+  "split": "48k/12k",
+  "n_val": 12000,
+  "smoke": 0,
+  "base_from": "runs/EXP-03-A-04/model（best ckpt @ ep18）",
+  "base_val_acc": 0.9953333333333333,
+  "base_err": 56,
+  "base_reproduced": true,
+  "agg_primary": "prob（mean of softmax）",
+  "agg_secondary": "logit（mean of logits）",
+  "n_tests": 1,
+  "bonferroni_alpha": 0.05,
+  "resolvable_images": 8.5,
+  "repairable_ceiling": 18,
+  "chunk": 2000,
+  "bs": 1024,
+  "total_sec": 773.0845996999997,
+  "peak_mem_mb": 1826.47265625,
+  "results": [
+    {
+      "name": "rand8",
+      "K": 8,
+      "n_val": 12000,
+      "acc_prob": 0.9954166666666666,
+      "err_prob": 55,
+      "acc_logit": 0.9951666666666666,
+      "err_logit": 58,
+      "sec": 361.56210330000613,
+      "mc_b": 15,
+      "mc_c": 14,
+      "mc_chi2": 0.0,
+      "mc_p_one": 0.5,
+      "mc_p_two": 1.0,
+      "mc_logit": {
+        "b": 15,
+        "c": 17,
+        "chi2": 0.03125,
+        "p_one": 0.4300250329542905,
+        "p_two": 0.860050065908581
+      }
+    },
+    {
+      "name": "rand8h",
+      "K": 8,
+      "n_val": 12000,
+      "acc_prob": 0.9956666666666667,
+      "err_prob": 52,
+      "acc_logit": 0.9955,
+      "err_logit": 54,
+      "sec": 318.66979519999586,
+      "mc_b": 11,
+      "mc_c": 7,
+      "mc_chi2": 0.5,
+      "mc_p_one": 0.2403411865234375,
+      "mc_p_two": 0.480682373046875,
+      "mc_logit": {
+        "b": 12,
+        "c": 10,
+        "chi2": 0.045454545454545456,
+        "p_one": 0.4159059524536133,
+        "p_two": 0.8318119049072266
+      }
+    }
+  ]
+}
